@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30 02:53 KST",
- "roundsDone": 21,
+ "updated": "2026-11-30 09:19 KST",
+ "roundsDone": 22,
  "drivers": [
   {
    "id": "antonelli",
@@ -11,9 +11,9 @@
    "dob": "2006-08-25",
    "team": "mercedes",
    "pos": 1,
-   "pts": 402,
-   "wins": 9,
-   "podiums": 16,
+   "pts": 427,
+   "wins": 10,
+   "podiums": 17,
    "best": 1,
    "ko": "안드레아 키미 안토넬리",
    "nat": "이탈리아",
@@ -29,31 +29,13 @@
    "dob": "1997-09-30",
    "team": "red_bull",
    "pos": 2,
-   "pts": 304,
+   "pts": 316,
    "wins": 4,
    "podiums": 13,
    "best": 1,
    "ko": "막스 페르스타펜",
    "nat": "네덜란드",
    "flag": "nl",
-   "note": ""
-  },
-  {
-   "id": "hamilton",
-   "code": "HAM",
-   "num": 44,
-   "first": "Lewis",
-   "last": "Hamilton",
-   "dob": "1985-01-07",
-   "team": "ferrari",
-   "pos": 3,
-   "pts": 267,
-   "wins": 1,
-   "podiums": 7,
-   "best": 1,
-   "ko": "루이스 해밀턴",
-   "nat": "영국",
-   "flag": "gb",
    "note": ""
   },
   {
@@ -64,12 +46,30 @@
    "last": "Russell",
    "dob": "1998-02-15",
    "team": "mercedes",
-   "pos": 4,
-   "pts": 264,
+   "pos": 3,
+   "pts": 282,
    "wins": 3,
-   "podiums": 8,
+   "podiums": 9,
    "best": 1,
    "ko": "조지 러셀",
+   "nat": "영국",
+   "flag": "gb",
+   "note": ""
+  },
+  {
+   "id": "hamilton",
+   "code": "HAM",
+   "num": 44,
+   "first": "Lewis",
+   "last": "Hamilton",
+   "dob": "1985-01-07",
+   "team": "ferrari",
+   "pos": 4,
+   "pts": 275,
+   "wins": 1,
+   "podiums": 7,
+   "best": 1,
+   "ko": "루이스 해밀턴",
    "nat": "영국",
    "flag": "gb",
    "note": ""
@@ -83,7 +83,7 @@
    "dob": "1999-11-13",
    "team": "mclaren",
    "pos": 5,
-   "pts": 264,
+   "pts": 274,
    "wins": 3,
    "podiums": 7,
    "best": 1,
@@ -101,7 +101,7 @@
    "dob": "1997-10-16",
    "team": "ferrari",
    "pos": 6,
-   "pts": 250,
+   "pts": 256,
    "wins": 1,
    "podiums": 6,
    "best": 1,
@@ -119,9 +119,9 @@
    "dob": "2001-04-06",
    "team": "mclaren",
    "pos": 7,
-   "pts": 167,
+   "pts": 182,
    "wins": 0,
-   "podiums": 3,
+   "podiums": 4,
    "best": 2,
    "ko": "오스카 피아스트리",
    "nat": "호주",
@@ -137,7 +137,7 @@
    "dob": "2004-09-28",
    "team": "red_bull",
    "pos": 8,
-   "pts": 122,
+   "pts": 126,
    "wins": 0,
    "podiums": 3,
    "best": 3,
@@ -155,7 +155,7 @@
    "dob": "2002-02-11",
    "team": "red_bull",
    "pos": 9,
-   "pts": 89,
+   "pts": 91,
    "wins": 0,
    "podiums": 0,
    "best": 5,
@@ -245,7 +245,7 @@
    "dob": "2004-10-14",
    "team": "audi",
    "pos": 14,
-   "pts": 14,
+   "pts": 15,
    "wins": 0,
    "podiums": 0,
    "best": 8,
@@ -457,31 +457,31 @@
   {
    "id": "mercedes",
    "pos": 1,
-   "pts": 666,
-   "wins": 12
+   "pts": 709,
+   "wins": 13
   },
   {
    "id": "ferrari",
    "pos": 2,
-   "pts": 517,
+   "pts": 531,
    "wins": 2
   },
   {
    "id": "red_bull",
    "pos": 3,
-   "pts": 440,
+   "pts": 456,
    "wins": 4
   },
   {
    "id": "mclaren",
    "pos": 4,
-   "pts": 431,
+   "pts": 456,
    "wins": 3
   },
   {
    "id": "rb",
    "pos": 5,
-   "pts": 114,
+   "pts": 116,
    "wins": 0
   },
   {
@@ -499,7 +499,7 @@
   {
    "id": "audi",
    "pos": 8,
-   "pts": 28,
+   "pts": 29,
    "wins": 0
   },
   {
@@ -542,12 +542,13 @@
   "18": "antonelli",
   "19": "verstappen",
   "20": "norris",
-  "21": "verstappen"
+  "21": "verstappen",
+  "22": "antonelli"
  },
  "podium": {
-  "21": [
-   "verstappen",
-   "norris",
+  "22": [
+   "antonelli",
+   "russell",
    "piastri"
   ]
  },
@@ -3827,6 +3828,162 @@
     "pts": 0,
     "t": "Did not start"
    }
+  ],
+  "22": [
+   {
+    "p": 1,
+    "d": "antonelli",
+    "g": 2,
+    "pts": 25,
+    "t": "1:23:58.209"
+   },
+   {
+    "p": 2,
+    "d": "russell",
+    "g": 1,
+    "pts": 18,
+    "t": "+31.476"
+   },
+   {
+    "p": 3,
+    "d": "piastri",
+    "g": 4,
+    "pts": 15,
+    "t": "+33.017"
+   },
+   {
+    "p": 4,
+    "d": "verstappen",
+    "g": 6,
+    "pts": 12,
+    "t": "+34.254"
+   },
+   {
+    "p": 5,
+    "d": "norris",
+    "g": 3,
+    "pts": 10,
+    "t": "+39.131"
+   },
+   {
+    "p": 6,
+    "d": "hamilton",
+    "g": 9,
+    "pts": 8,
+    "t": "+57.518"
+   },
+   {
+    "p": 7,
+    "d": "leclerc",
+    "g": 7,
+    "pts": 6,
+    "t": "+58.001"
+   },
+   {
+    "p": 8,
+    "d": "hadjar",
+    "g": 5,
+    "pts": 4,
+    "t": "+59.323"
+   },
+   {
+    "p": 9,
+    "d": "lawson",
+    "g": 10,
+    "pts": 2,
+    "t": "+22.479"
+   },
+   {
+    "p": 10,
+    "d": "bortoleto",
+    "g": 13,
+    "pts": 1,
+    "t": "+27.015"
+   },
+   {
+    "p": 11,
+    "d": "bearman",
+    "g": 11,
+    "pts": 0,
+    "t": "+29.410"
+   },
+   {
+    "p": 12,
+    "d": "hulkenberg",
+    "g": 15,
+    "pts": 0,
+    "t": "+36.611"
+   },
+   {
+    "p": 13,
+    "d": "colapinto",
+    "g": 14,
+    "pts": 0,
+    "t": "+45.128"
+   },
+   {
+    "p": 14,
+    "d": "gasly",
+    "g": 12,
+    "pts": 0,
+    "t": "+46.003"
+   },
+   {
+    "p": 15,
+    "d": "sainz",
+    "g": 16,
+    "pts": 0,
+    "t": "+1:18.293"
+   },
+   {
+    "p": 16,
+    "d": "rafael_camara",
+    "g": 18,
+    "pts": 0,
+    "t": "+1:35.662"
+   },
+   {
+    "p": 17,
+    "d": "albon",
+    "g": 17,
+    "pts": 0,
+    "t": "+16.844"
+   },
+   {
+    "p": 18,
+    "d": "perez",
+    "g": 22,
+    "pts": 0,
+    "t": "+1:09.861"
+   },
+   {
+    "p": 19,
+    "d": "bottas",
+    "g": 21,
+    "pts": 0,
+    "t": "+16.321"
+   },
+   {
+    "p": 20,
+    "d": "alonso",
+    "g": 19,
+    "pts": 0,
+    "t": "Retired"
+   },
+   {
+    "p": 21,
+    "d": "stroll",
+    "g": 20,
+    "pts": 0,
+    "t": "Retired"
+   },
+   {
+    "p": 22,
+    "d": "lindblad",
+    "g": 8,
+    "pts": 0,
+    "t": "Retired"
+   }
   ]
  },
  "sprints": {
@@ -4932,52 +5089,76 @@
  },
  "news": [
   {
-   "en": "Antonelli wins Qatar GP as car damage denies Russell",
-   "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT",
+   "en": "All the key moments from the 2026 Qatar Grand Prix",
+   "url": "https://www.formula1.com/en/latest/article/qatar-lowdown-all-the-key-moments-as-antonelli-triumphs-while-russell-suffers-further-misfortune.1jjkYjXbWCCZLVAGxPCNXB",
    "src": "Formula1.com",
    "date": ""
   },
   {
-   "en": "OFFICIAL GRID: Who starts where for the Qatar Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/official-grid-who-starts-where-in-qatar-after-camara-and-perez-penalties.3azM74UqadmNHBcFAOlNSX",
+   "en": "What the teams said – Race day in Qatar",
+   "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
    "src": "Formula1.com",
    "date": ""
   },
   {
-   "en": "LIVE COVERAGE: Antonelli wins Qatar GP as Russell suffers damage",
-   "url": "https://www.formula1.com/en/latest/article/live-coverage-formula-1-qatar-airways-qatar-grand-prix-2026.75GqbyYJvwzMjkX8qQMScp",
+   "en": "Antonelli-Russell battle ‘too much of a 2016 reminder’ – Wolff",
+   "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr",
    "src": "Formula1.com",
    "date": ""
   },
   {
-   "en": "F1 drivers pay tribute to retiring MotoGP legend Marquez",
-   "url": "https://www.formula1.com/en/latest/article/it-is-unbelievable-what-he-has-achieved-f1-drivers-pay-tribute-to-retiring-motogp-legend-marc-marquez.yOhgaz9R8orc8Wf3ApXLm",
+   "en": "Dunne takes victory and F2 championship lead in Qatar Feature Race",
+   "url": "https://www.formula1.com/en/latest/article/f2-dunne-takes-victory-and-championship-lead-in-qatar-feature-race.3QlPnis5JlXmKy5JLxCEmn",
    "src": "Formula1.com",
    "date": ""
   },
   {
-   "en": "Bearman surprises Haas with 'perfect lap' to earn P11 in Qatar",
-   "url": "https://www.formula1.com/en/latest/article/i-pushed-it-to-the-absolute-limit-bearman-surprises-haas-with-perfect-lap-to-earn-p11-in-qatar.7mrKzD3EqU8aIASAyKYfWM",
+   "en": "Racing Bulls drivers offer verdict on contact in Qatar GP",
+   "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o",
    "src": "Formula1.com",
    "date": ""
   },
   {
-   "en": "Gasly identifies where Alpine are lacking in Qatar",
-   "url": "https://www.formula1.com/en/latest/article/gasly-identifies-where-alpine-are-lacking-in-qatar-as-he-reflects-on-challenging-weekend-so-far.3JndYziyDQgtdw8jVuBVqA",
+   "en": "Hamilton and Leclerc explain Qatar issues amid ‘painful’ run",
+   "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc",
    "src": "Formula1.com",
    "date": ""
   },
   {
-   "en": "What are the tyre strategy options for the Qatar Grand Prix?",
-   "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT",
+   "en": "P3 in Qatar ‘definitely the best we could’ve done’ – Piastri",
+   "url": "https://www.formula1.com/en/latest/article/piastri-insists-p3-in-qatar-definitely-the-best-we-couldve-done-after-stressful-final-stint.2jUh2LYH3bXuBxH4axJpyJ",
    "src": "Formula1.com",
    "date": ""
   },
   {
-   "en": "What To Watch For in the Qatar Grand Prix",
-   "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE",
+   "en": "Red Bull drivers detail damage caused to cars in Qatar GP",
+   "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
    "src": "Formula1.com",
    "date": ""
+  },
+  {
+   "en": "Russell reacts to damage ruining Qatar GP victory chances",
+   "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "Antonelli clarifies offer to hand Russell Qatar GP win",
+   "url": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "Lewis Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
+   "url": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-11-29"
+  },
+  {
+   "en": "What caught Mercedes out with Russell’s damage issue in Qatar",
+   "url": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-11-29"
   },
   {
    "en": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
@@ -4990,33 +5171,15 @@
    "url": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
    "date": "2026-11-29"
-  },
-  {
-   "en": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
-   "url": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "src": "Autosport",
-   "date": "2026-11-29"
-  },
-  {
-   "en": "George Russell: Qatar GP debris \"unacceptable\" after costly floor damage",
-   "url": "https://www.motorsport.com/f1/news/george-russell-qatar-gp-debris-unacceptable-after-costly-floor-damage/10879149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-11-29"
-  },
-  {
-   "en": "F1 Qatar GP: Kimi Antonelli takes 10th win of season over luckless George Russell",
-   "url": "https://www.motorsport.com/f1/news/f1-qatar-gp-report/10879106/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-11-29"
-  },
-  {
-   "en": "Five quick takeaways from F1's Qatar GP",
-   "url": "https://www.motorsport.com/f1/news/five-quick-takeaways-from-qatar-gp/10879092/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-11-29"
   }
  ],
  "newsKo": [
+  {
+   "ko": "'F1 카타르 그랑프리 질주'…정상 오른 키미 안토넬리",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBDczc4SDNyeFpEdGNJcFpVNTdiQ3I4WXN3bFhrWTd5a1hiSUJ6aGlqZjlxUllwdmJ2Mnd0eExaOXFwSnFlTXNzcXdqdjM3V2s5RHZsaVZDekkyTERuUmlEa3ZSWDlVbGgyNVFUa19rOE93MENfMTE5ZQ?oc=5",
+   "src": "연합뉴스",
+   "date": "2026-11-29"
+  },
   {
    "ko": "타이슨-제이크 폴 복싱, 단 몇 초 등장했는데 F1 그랑프리까지…2년 만에 세계적 스타로 → '100만 팔로워 눈앞'",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUR1FjYmRhSC1oQ2FfaVc5eW1YYWhPZ0J1ZlVaenJUZnVIRUc1TXRYVjRJOVdac202dzQ1bldGbWJUeDhhdGhzM2oxMVdXSERFMnFCUGZ4X2F6WVdvVG1obnE5QXhBNnI4X2pNUjF0c1Y?oc=5",
@@ -5036,26 +5199,20 @@
    "date": "2026-11-29"
   },
   {
-   "ko": "런 유니버스 페스티벌 2026 성료…1만 관객, F1 데모 런에 환호",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MLUQ3NWFwRzZEVktvZl85Vlh6RnM4LXFONWNBeTdDcDdZbkN6LUZKeEJXQ0M5bktidFQ1MzNmd0RtTU1NNjNNdnVwTmEyT1M3VXRKWHFFWGRnbnhVYWZOdGUtbWtiTVFyaUZr?oc=5",
-   "src": "파이낸셜신문",
-   "date": "2026-11-29"
-  },
-  {
    "ko": "[2026 F1 제22전 카타르 GP 예선 공식 기자회견] 러셀 “올 시즌 경주차가 가장 좋았다”",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IXzFnd3BkQXNEczV3NU8xd3pvcTBQZlctaFF4SFNkbW1hMk4wTHVrVnR1Vi1NdnduQkJvRDN6SVN4cFc2Uk95cXg4NS1wOHJQMWxRV1JiRzdkT25XMjdWTWtOZWU5UHBMLWZ5OXZ1TQ?oc=5",
    "src": "오토레이싱",
    "date": "2026-11-29"
   },
   {
-   "ko": "애스턴마틴 F1 머신, 인제스피디움서 53초675·시속 273km 기록",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JSVViTTdSd2Q5X3NkVXpmT3lzWV93UzJJaXpOTWxTWWwyaENXbzdkVVZxUFV6eW1JYkp6LXhDU05NM19VWElOVUo4TGRMY2VKRVdQSXdpWkItVUN3eG5UV0tkX3BOZ0RxVXpyMDg3Yw?oc=5",
+   "ko": "[2026 F1 제22전 카타르 GP 결선] 메르세데스 전 세션 원투, 안토넬리 시즌 10승",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JT2tsUEVESDVhZ0Z4b01YX2RQQ2h3dzZqaEZKYjBJNFY3dDhDbE9FVmFhV182Um5weDg0M1VQdGw4VFFrMGxXb3lkTW9ISHZDVFQ4NXg5UmdLQnRreURsM0NMSWNlVDJSRkF5N0lJbw?oc=5",
    "src": "오토레이싱",
-   "date": "2026-11-28"
+   "date": "2026-11-29"
   },
   {
-   "ko": "[2026 F1 제22전 카타르 GP FP3] 메르세데스, 자유주행 전 세션 원투",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iaWs2bUtTRkxFVUtjdHpXWXNIWkgxbW55dW9XZkFaWDZPQWVRQ3pIN1FRNXJzUXB1Vm1qMF9MNy0zT3VvNk4wRjkwRjJDYTZUWlBiMHAtVkUxSGlucmFhLThjNEctenFoQkxKN04wYw?oc=5",
+   "ko": "애스턴마틴 F1 머신, 인제스피디움서 53초675·시속 273km 기록",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JSVViTTdSd2Q5X3NkVXpmT3lzWV93UzJJaXpOTWxTWWwyaENXbzdkVVZxUFV6eW1JYkp6LXhDU05NM19VWElOVUo4TGRMY2VKRVdQSXdpWkItVUN3eG5UV0tkX3BOZ0RxVXpyMDg3Yw?oc=5",
    "src": "오토레이싱",
    "date": "2026-11-28"
   },
