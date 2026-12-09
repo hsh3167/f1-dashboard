@@ -595,6 +595,9 @@ function select(id){
 const done = DATA.calendar.filter(r=>r.winner);
 const remaining = DATA.calendar.filter(r=>!r.winner);
 const nextR = remaining[0];
+const seasonOver = !nextR;                       // 전 라운드 종료 → 다음 레이스 없음
+const finalR = DATA.calendar[DATA.calendar.length-1];
+const heroR = nextR || finalR;
 const maxD = DR[0].pts, maxC = DATA.constructors[0].pts;
 
 function panel(id,html){ const s=document.createElement('section');
@@ -611,7 +614,22 @@ Object.entries(DATA.podium||{}).forEach(([rd,v])=>{ if(!podiumMap[rd]) podiumMap
 panel('overview',`
  <div class="hero">
   <div class="next">
-   ${trackSVG(nextR.circuit,'trackbg')}
+   ${trackSVG(heroR.circuit,'trackbg')}
+   ${seasonOver ? `
+   <div class="lbl"><span class="dot"></span><span class="eyebrow">시즌 종료 · ${DATA.season} World Champion</span></div>
+   <h3>${esc(lead.first)} ${esc(lead.last)}</h3>
+   <div class="venue">${flag(lead.flag)} ${esc(lead.ko)} · ${esc(T[lead.team].ko)} ${esc(T[lead.team].chassis)}</div>
+   <div class="cd">
+     <div><div class="v">${lead.pts}</div><div class="k">Points</div></div>
+     <div><div class="v">${lead.wins}</div><div class="k">Wins</div></div>
+     <div><div class="v">${lead.podiums}</div><div class="k">Podiums</div></div>
+     <div><div class="v">+${lead.pts-second.pts}</div><div class="k">Margin</div></div>
+   </div>
+   <div class="nextmeta">
+     <span>최종전 <b>${esc(finalR.ko)}</b> · ${KDAY(finalR.date)}</span>
+     <span>전 <b>${DATA.totalRounds}전</b> 종료</span>
+     <span>다음 시즌 캘린더가 반영될 때까지 최종 결과를 표시합니다</span>
+   </div>` : `
    <div class="lbl"><span class="dot"></span><span class="eyebrow">다음 레이스 · Round ${nextR.rd}</span></div>
    <h3>${esc(nextR.ko)}</h3>
    <div class="venue">${flag(nextR.flag)} ${esc(nextR.circuit.name)} · ${esc(nextR.circuit.loc)}</div>
@@ -620,17 +638,17 @@ panel('overview',`
      <span>결승 <b>${KDATE(nextR.date)}</b> (KST)</span>
      <span>예선 <b>${KDATE(nextR.quali)}</b></span>
      <span>랩 길이 <b>${(nextR.circuit.length/1000).toFixed(3)} km</b></span>
-   </div>
+   </div>`}
   </div>
   <div class="leaders">
    <div class="lead" style="--tc:${T[lead.team].c}">
-    <div class="who"><div class="k">드라이버 챔피언십 선두</div>
+    <div class="who"><div class="k">${seasonOver?"드라이버 월드 챔피언":"드라이버 챔피언십 선두"}</div>
       <div class="nm">${esc(lead.first)} ${esc(lead.last)}</div>
       <div class="tm">${esc(T[lead.team].ko)} · ${lead.wins}승</div></div>
     <div class="pts"><div class="v">${lead.pts}</div><div class="g">+${lead.pts-second.pts} vs ${esc(second.last)}</div></div>
    </div>
    <div class="lead" style="--tc:${T[lc.id].c}">
-    <div class="who"><div class="k">컨스트럭터 선두</div>
+    <div class="who"><div class="k">${seasonOver?"컨스트럭터 월드 챔피언":"컨스트럭터 선두"}</div>
       <div class="nm">${esc(T[lc.id].ko)}</div>
       <div class="tm">${esc(T[lc.id].chassis)} · ${lc.wins}승</div></div>
     <div class="pts"><div class="v">${lc.pts}</div><div class="g">+${lc.pts-sc.pts} vs ${esc(T[sc.id].ko)}</div></div>
@@ -638,12 +656,15 @@ panel('overview',`
   </div>
  </div>
  <div class="statrow" style="margin-bottom:22px">
+  ${seasonOver ? `
+  <div class="stat"><div class="k">시즌</div><div class="v">${DATA.totalRounds} / ${DATA.totalRounds}</div><div class="s">전 일정 종료</div></div>
+  <div class="stat"><div class="k">컨스트럭터 챔피언</div><div class="v" style="font-size:19px">${esc(T[lc.id].ko)}</div><div class="s">${lc.pts}점 · ${lc.wins}승</div></div>` : `
   <div class="stat"><div class="k">진행</div><div class="v">${DATA.roundsDone} / ${DATA.totalRounds}</div><div class="s">남은 레이스 ${remaining.length}전</div></div>
-  <div class="stat"><div class="k">남은 최대 획득 점수</div><div class="v">${remaining.length*25 + remaining.filter(r=>r.sprint).length*8}</div><div class="s">스프린트 ${remaining.filter(r=>r.sprint).length}회 포함</div></div>
+  <div class="stat"><div class="k">남은 최대 획득 점수</div><div class="v">${remaining.length*25 + remaining.filter(r=>r.sprint).length*8}</div><div class="s">스프린트 ${remaining.filter(r=>r.sprint).length}회 포함</div></div>`}
   <div class="stat"><div class="k">우승 분포</div><div class="v">${new Set(done.map(r=>r.winner)).size}명</div><div class="s">${DATA.constructors.filter(c=>c.wins).length}개 팀</div></div>
-  <div class="stat"><div class="k">타이틀 경쟁</div><div class="v">${lead.pts-second.pts}점</div><div class="s">1위–2위 격차</div></div>
+  <div class="stat"><div class="k">${seasonOver?"우승 마진":"타이틀 경쟁"}</div><div class="v">${lead.pts-second.pts}점</div><div class="s">1위–2위 격차</div></div>
  </div>
- <div class="sechead"><h2>지난 레이스 — ${esc(lastR.ko)}</h2><span class="hint">Round ${lastR.rd} · ${KDAY(lastR.date)}</span></div>
+ <div class="sechead"><h2>${seasonOver?"최종전":"지난 레이스"} — ${esc(lastR.ko)}</h2><span class="hint">Round ${lastR.rd} · ${KDAY(lastR.date)}</span></div>
  <div class="podium">
   ${(podiumMap[lastR.rd]||[lastR.winner]).map((id,i)=>{const d=byId[id];return `
    <div class="pod" style="--tc:${T[d.team].c}">
@@ -701,7 +722,7 @@ panel('sched',`
  <div class="sechead"><h2>2026 캘린더</h2><span class="hint">GP를 클릭하면 실제 서킷 도면과 상세 정보가 열립니다</span></div>
  <div class="notice">${esc(DATA.cancelled.text)} <a href="${DATA.cancelled.url}" target="_blank" rel="noopener">자세히 ↗</a></div>
  <div class="clist">${DATA.calendar.map(r=>{
-   const isNext = r.rd===nextR.rd, w = r.winner?byId[r.winner]:null;
+   const isNext = !!nextR && r.rd===nextR.rd, w = r.winner?byId[r.winner]:null;
    return `<button class="round ${r.winner?'done':''} ${isNext?'nextup':''}" data-rd="${r.rd}">
      <span class="rd">R${String(r.rd).padStart(2,'0')}</span>
      ${trackSVG(r.circuit,'thumb')}
@@ -797,13 +818,14 @@ document.getElementById('srclist').innerHTML = DATA.sources.map(([n,u])=>
 /* countdown */
 const cdEl=document.getElementById('cd');
 function tick(){
+  if(!cdEl || !nextR) return;
   const t=new Date(nextR.date)-new Date();
   if(t<=0){cdEl.innerHTML='<div><div class="v">LIVE</div><div class="k">Race day</div></div>';return}
   const d=Math.floor(t/864e5),h=Math.floor(t/36e5)%24,m=Math.floor(t/6e4)%60,s=Math.floor(t/1e3)%60;
   cdEl.innerHTML=[[d,'Days'],[h,'Hours'],[m,'Min'],[s,'Sec']].map(([v,k])=>
     `<div><div class="v">${String(v).padStart(2,'0')}</div><div class="k">${k}</div></div>`).join('');
 }
-tick(); setInterval(tick,1000);
+if(cdEl && nextR){ tick(); setInterval(tick,1000); }
 
 /* modal */
 const modal=document.getElementById('modal'), sb=document.getElementById('sheetbody');
