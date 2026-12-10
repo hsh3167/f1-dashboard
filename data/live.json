@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 12:05 KST",
+ "updated": "2026-12-11 03:16 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5246,6 +5246,48 @@
  },
  "news": [
   {
+   "en": "Why Aston Martin turned to Wheatley",
+   "url": "https://www.formula1.com/en/latest/article/analysis-why-aston-martin-have-turned-to-jonathan-wheatley-as-their-new-team-principal.6ENO6oDX38R0REYHJJOzoN",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "Aston Martin announce Wheatley as new Team Principal",
+   "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "F1 The Show Official Watch Party. Tickets Coming Soon",
+   "url": "https://www.formula1.com/en/latest/article/f1-the-show-official-watch-party-tickets-coming-soon.5bE36sVCqwWdGXbhnEchRk",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "QUIZ: Can you identify the stars of the 2026 F1 season?",
+   "url": "https://www.formula1.com/en/latest/article/trivia-guess-who.Fe3pVzZy3lzDRL8KvfsDp",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "The highs and lows of Williams’ season",
+   "url": "https://www.formula1.com/en/latest/article/sainz-picks-out-highlight-of-williams-long-tough-year-as-albon-reflects-on-mentally-demanding-season.2kUTguKuzULbByCPKdfBHc",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "Why Mercedes tested their own ‘Macarena’ wing in Abu Dhabi",
+   "url": "https://www.formula1.com/en/latest/article/tech-weekly-why-mercedes-tested-but-didnt-race-their-own-macarena-rear-wing-in-abu-dhabi.18Z7M8MXpSmhDqRLaGKFtn",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "F1 The Show – Tickets now on sale for 2027 season launch in Milan",
+   "url": "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
    "en": "The 5 drivers who could win the 2027 F1 title",
    "url": "https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20",
    "src": "Formula1.com",
@@ -5264,77 +5306,41 @@
    "date": ""
   },
   {
-   "en": "Perez and Bottas reflect on Cadillac ‘journey’ in first year",
-   "url": "https://www.formula1.com/en/latest/article/its-been-a-journey-perez-and-bottas-reflect-on-first-season-for-cadillac-and-the-big-step-expected-in-2027.5WTJlgIWNkzg2h5kNFzMqf",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "McLaren lodge petition against Norris’ Abu Dhabi penalty",
-   "url": "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "Who impressed our Power Rankings judges in Abu Dhabi?",
-   "url": "https://www.formula1.com/en/latest/article/power-rankings-who-impressed-our-judges-at-the-abu-dhabi-grand-prix.76Mn0CcMZFQKmHQw5qvMzA",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "Hadjar fastest as F1 season concludes with Abu Dhabi test",
-   "url": "https://www.formula1.com/en/latest/article/hadjar-fastest-for-red-bull-as-f1-season-concludes-with-abu-dhabi-test.6fp3zS6IW1BTDPc4oakenw",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "McLaren sign Ella Hakkinen for 2027 F1 ACADEMY season",
-   "url": "https://www.formula1.com/en/latest/article/mclaren-sign-ella-hakkinen-for-2027-f1-academy-season.5DBykucmhtpcI73dFNKKgv",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "Check out the best images from the Abu Dhabi post-season test",
-   "url": "https://www.formula1.com/en/latest/article/gallery-check-out-the-best-images-as-drivers-hit-the-track-for-abu-dhabi-post-season-test.01fY724VcrrZyLLXmQGfxA",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "Win 'encapsulated everything we've been through' – Lambiase",
-   "url": "https://www.formula1.com/en/latest/article/encapsulated-everything-that-weve-been-through-lambiase-reflects-on-final-win-with-verstappen.MM8LqGVTMxn5x7LRfNKQo",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”",
-   "url": "https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-10"
-  },
-  {
-   "en": "Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season",
-   "url": "https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-10"
-  },
-  {
-   "en": "Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds",
-   "url": "https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-10"
-  },
-  {
-   "en": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
-   "url": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "en": "Aston Martin confirms Wheatley as new F1 team principal",
+   "url": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
+  },
+  {
+   "en": "Perez to end F1 career in 2029: \"This is my last chapter\"",
+   "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-10"
+  },
+  {
+   "en": "FIA WMSC approves F1's return to V8s in 2030",
+   "url": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-10"
+  },
+  {
+   "en": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
+   "url": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-10"
   }
  ],
  "newsKo": [
   {
-   "ko": "메르세데스 F1, 더블 타이틀로 정상 복귀한 2026 시즌",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jTDBFOFNNQVVXN1BaZ2pyQW5GNF9CODBOVTN1aERmdlo2WGRwLVVUVjFFNXBvYjNnWkdYSWc3YldSTFBtVGNLamJEdnFELVFCOTluakVYUnpmVnpPdHlXd01iWTdtY1k2VVotR0xpTQ?oc=5",
-   "src": "오토레이싱",
+   "ko": "레고의 새로운 레이스 위크 캘린더와 함께 브릭으로 완성하는 2027 포뮬러 1 시즌",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmRnNG9uYV9Ia2hlYmw2VksyVzR2NlhBZEViNS03RGhtRHczSTNHQk5EWlVSdjIxWUhMcmthVXRfcmpGV1dUSklJTGlEaDVTN2xaUi1yeWZPUFRmWEE5Ymx6TUNpTk9HSFhseFpIakJfc0RJOVh5X0xfOTdvRUlyRkpQeUtHbS04eEFPU1Nn?oc=5",
+   "src": "Hypebeast.KR",
+   "date": "2026-12-10"
+  },
+  {
+   "ko": "벨로와 맥라렌 마스터카드 포뮬러 1® 팀, 리브 유어 팬덤으로 팬들의 상상이 현실이 된 시즌 기념",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VS2x5a3F2ZVhwU3Y3NUg1OUpPRlRYR2o3MW9vOGVaMFdHbERCdUxwNTBDa3o5ei14ckJULXJlQjZhdmZ1TVdhcUQxUUZUMEFkWF9ub2VsQlFKTUkyTThDdw?oc=5",
+   "src": "뉴시스",
    "date": "2026-12-10"
   },
   {
@@ -5344,8 +5350,14 @@
    "date": "2026-12-10"
   },
   {
-   "ko": "레드불 F1, 최종전 역전승으로 마지막 8경기서 5승",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pOUkxdm1HX0h0ejNHQ0pXaGxoVGswb1ZfMU1KbkxKb0hvX3J1cVZNb3ZhUlJpZk9RakxxSDB5Q1RTalhSdXR4VnNObm5xdEZIVWFReXQ0YnRSZE0tQUZtblY3MnliVTBtbjQ2cE9ZWQ?oc=5",
+   "ko": "메르세데스 F1, 더블 타이틀로 정상 복귀한 2026 시즌",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jTDBFOFNNQVVXN1BaZ2pyQW5GNF9CODBOVTN1aERmdlo2WGRwLVVUVjFFNXBvYjNnWkdYSWc3YldSTFBtVGNLamJEdnFELVFCOTluakVYUnpmVnpPdHlXd01iWTdtY1k2VVotR0xpTQ?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-10"
+  },
+  {
+   "ko": "페라리 F1, 컨스트럭터즈 2위로 시즌 마감",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtbm04SFZrbVdtVlc5VDJDV09GandHSTNUNlFJVVJXRG9PaFIzaTlLSDdpYTJOTHFwSnFjeVlDb2hiS2RXT3F5ZUZuTFZqUW9LSF9kQzdrTHRwVnZPalBPTWYzNjRraGFGSzZtWHNDMA?oc=5",
    "src": "오토레이싱",
    "date": "2026-12-10"
   },
@@ -5356,10 +5368,16 @@
    "date": "2026-12-10"
   },
   {
-   "ko": "맥라렌, 노리스 5초 페널티 재심 요청…F1 팀 순위 3위 탈환 추진",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lMnpCWVg1QVV4QWp1OWtzeDVoa19VYzVjcDBZR3NYRlRkVXBSZUgxMjBPdXE1VlVxZk50ZHlXd3RpaEJDSWdBc3ltamp0TkExd2p6Qw?oc=5",
-   "src": "이투데이",
-   "date": "2026-12-09"
+   "ko": "레드불 F1, 최종전 역전승으로 마지막 8경기서 5승",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pOUkxdm1HX0h0ejNHQ0pXaGxoVGswb1ZfMU1KbkxKb0hvX3J1cVZNb3ZhUlJpZk9RakxxSDB5Q1RTalhSdXR4VnNObm5xdEZIVWFReXQ0YnRSZE0tQUZtblY3MnliVTBtbjQ2cE9ZWQ?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-10"
+  },
+  {
+   "ko": "맥라렌, 2027 F1 아카데미에 엘라 하키넨 발탁",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1MGd5c1ZhcmcwcU52WTJuVVVCcWtEX0NoRkxGSlJVN19abDJRVjc0VWU1VURzWHhPaU5zeE1MWFRMVW4tZHhpVDVvQlc3N240dEllbnVGaHJzaDF1U2xMdl9SLVpZVUM2bzcwWGVtaw?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-10"
   },
   {
    "ko": "F1 11개 팀, 트랙 밖 경쟁 내려놓고 런던 마라톤서 자선 활동",
@@ -5384,24 +5402,6 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VRXZPY0k5OW4tbW5kVXp5YUtVa2t5ZVhJT1hkZm5wZGRTME9TeWEwdXZsV0FCSjE3UW41VlptcFlHcDBidXAtdkFHc3E4RkRvVS1GZjdVcktJWHBLbUZ3czZkZWJTMW1Nc3dyRnN3?oc=5",
    "src": "고카넷",
    "date": "2026-12-08"
-  },
-  {
-   "ko": "F1 아부다비 그랑프리, 역전으로 완성한 막스 베르스타펜의 우승",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMSWJuM3RQSDhDbllrRWpxUW1fMXFnY0EzejRrRE1WdEtPN1JoX09vYWxLZzJ0a1dqUWFZSGVBVkgtZzk3bWZsUDdLTG5mYTlMeFFNMHdIUk85NURyYXpkdFR0TFZxR0ZleGRPaHhuSkZKVFQ0ZUZKWg?oc=5",
-   "src": "Marie Claire Korea",
-   "date": "2026-12-07"
-  },
-  {
-   "ko": "F1 최종전, 130억짜리 ‘5초 페널티’",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaUROVkFWQWpacHJ6M09SR0xIUGVidWNHUXJyOXN5NmdMQTU4aTlmZ3AzbkZTX1JlVXItU3RoR2VBX0tpQjU1WGZPZV9NcFpLcmdOVnl3MjZaQjcxY2p6dTV6eThSVEViT2Z6cEJWbF8yOVZ1d29uamFvUV9vX0ZITVVXdVE3OXFjZDQ4?oc=5",
-   "src": "조선일보",
-   "date": "2026-12-07"
-  },
-  {
-   "ko": "메르세데스-AMG 페트로나스 F1팀, 6년 만에 드라이버·컨스트럭터 챔피언십 석권",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VOEVBbXVJNU1VVXNpSmJIQU9JSnNxVGh5ei1WcWJDWGNLMHlkcERBNG9tMjdYdmdzb25tR3VtWmI5WDdHUm5UU09jcjZLUWpvTTNtX2FUeUtINkc5SjliRWJ6aXg5dU5ZZF9RUjV3?oc=5",
-   "src": "아시아투데이",
-   "date": "2026-12-07"
   }
  ]
 }
