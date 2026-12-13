@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 03:17 KST",
+ "updated": "2026-12-13 18:07 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5332,27 +5332,39 @@
  ],
  "newsKo": [
   {
+   "ko": "[2026 FIA 어워즈] 메르세데스 F1, 컨스트럭터 & 드라이버 월드 챔피언십 트로피 수상",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Qcjh0T3Z4dS1IeWo1c0JhZ1I4d0hIeTlydC1NTVhXT3Z5WWxvdVBQUDM5eXhHSlhxeDB1OEJJT3JVQzhuMTRBNDhtOGFaOG9GeFpNRHFLbnZoVFE1Rko2SmN2cEZ6Q05BVFlKRnNR?oc=5",
+   "src": "고카넷",
+   "date": "2026-12-13"
+  },
+  {
+   "ko": "맥라렌 F1, 2027년형 경주차 제작 전 900만5,000달러에 낙찰",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iVmV6eHVoRDVYTzRkUUdwVW5pVlRMaE5wNFpiVy1TY093aUJiLVJsWnREdzhrVHJlVTc4b0FYeFItam9kYTJKWXBQRmNMRG5DZ3ZGSlNFY0hNTnBkb0RhWkotS3h1MHhUNE45eGtYYw?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-13"
+  },
+  {
+   "ko": "맥라렌 F1, 아부다비 GP 재심 청원 기각·컨스트럭터즈 4위 확정",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyYU42LWllQjBkcEZoVkpKRnhpNVpBQzFlZHZveHc5N29KMkJETkIzcnFtbjNXNjVIa25xTUZrRnJ3UnQtS2ZHenV5WTRIRzNpLTBNM2xVU0NBVFFtRTZkREFqSndSNWpHdExPVG16bw?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-13"
+  },
+  {
    "ko": "애스턴마틴 F1, 휘틀리 대표 선임·지휘 체계 재편",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KUXk3YWxTOGVQNjRQRU9sSmRBZG03MTczNjF4cl96Mk9WZUhkaHIxNE9ENERFcThGbkRoOWFKZkUzZFZiWWd5VUYxZmY3M3c0Ynp4NVBFN1lUR3lHNUJNWlBySGJ1YkZvM3QyLWkxcw?oc=5",
    "src": "오토레이싱",
    "date": "2026-12-12"
   },
   {
-   "ko": "[2026 F1 23R] 맥라렌 노리스 5초 페널티 재심 청원 기각… 레드불 팀 챔피언십 3위 확정",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uYVM2Z2w5RmRPMDNfRmZlYWExUDFFdW1WNEZDQXVYSFdJNXpWWkczenFwSnN1YmFfQnZaaVprX3pzZ0llWXVQMXBIZzFnZW9obWdLYzR6Sl9xcXhqMTJVc3ZBd3Rka1BGUFFQdTFn?oc=5",
-   "src": "고카넷",
-   "date": "2026-12-12"
+   "ko": "F1황제 발언에 머스크 '분노'…\"위선자\" 맹비난 [지금이뉴스]",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PdDlTSGpVUWx0TDhidWcyMVVWWlNFdHY0cmJSc3Y3X3lncTlQTk5tWEVHbmFBc2swNWF3OXcxS1ppRVJVSjNfQ3NYaGFyLWl5TWM0ZjBmYU5PcHBUS1NETDl6QVYwV29ZQWJaS29na1E3YzZwMkE?oc=5",
+   "src": "YTN",
+   "date": "2026-12-11"
   },
   {
    "ko": "인피니티, 르노 스포츠 포뮬러 원과",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYN0tNQ29nS2RpRUlORGppNDc3TEVkd3huUXhzbER6ZVFodGlWQ1ZkZjJqS3VSdU5EVHp6eVRRWnlVTk5NbEU2TW1ENjJJNmhYZnI0QnJnTWttSWNKMFlzbUlsZTZHUFljTVR2MDc5ODc4TE9vQUlxSVJQWQ?oc=5",
    "src": "교통일보",
-   "date": "2026-12-11"
-  },
-  {
-   "ko": "F1황제 발언에 머스크 '분노'…\"위선자\" 맹비난 [지금이뉴스]",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oV2xEYy01azRZSlA1SHQwcXZXUDJtN2MtUWNfM2pZSzZNWnEyX2h4Uy15aE9xSHRNTjlCMGhSelQ5MGs3M0NZMkNQc0dib2xBMmE1ZktXbzJCcjg1M2lJXzNGYzU0YzdCR1ZUOFJidzcxNHgtWHc?oc=5",
-   "src": "YTN",
    "date": "2026-12-11"
   },
   {
@@ -5365,6 +5377,12 @@
    "ko": "'20세 챔피언' 안토넬리, 세대교체 신호탄? [F1]",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tS2hVQUc2Y0xSSUVsQUY4WGtMUU5ja2xfX1dZUjJCdEZYWkxRdVk5WGlTQnNIeWVKTjN5eXN5LTRVWUVkNThoeVJWS25WRllndVpjaTcwaDZscHk2a3prcEd3WFV2alFEVnc?oc=5",
    "src": "스포츠Q",
+   "date": "2026-12-10"
+  },
+  {
+   "ko": "레고의 새로운 레이스 위크 캘린더와 함께 브릭으로 완성하는 2027 포뮬러 1 시즌",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUmRnNG9uYV9Ia2hlYmw2VksyVzR2NlhBZEViNS03RGhtRHczSTNHQk5EWlVSdjIxWUhMcmthVXRfcmpGV1dUSklJTGlEaDVTN2xaUi1yeWZPUFRmWEE5Ymx6TUNpTk9HSFhseFpIakJfc0RJOVh5X0xfOTdvRUlyRkpQeUtHbS04eEFPU1Nn?oc=5",
+   "src": "Hypebeast.KR",
    "date": "2026-12-10"
   },
   {
@@ -5382,24 +5400,6 @@
   {
    "ko": "맥라렌 F1, 챔피언십 3위 가른 5초 페널티 재심 요청",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JN2RlVlQwR0M1SGw5REhxdWRCRlFMbGNJQzFaZ2JtUDY1d3ZiWFZKWkVRRThvRzFSNWZ0M2F5Q21ub1ZNOWt2V2ppOG1Qbll0UTJJYllvenJjWFZBNTRDM0FLSHctMFhlRkNGVmpQdw?oc=5",
-   "src": "오토레이싱",
-   "date": "2026-12-10"
-  },
-  {
-   "ko": "페라리 F1, 컨스트럭터즈 2위로 시즌 마감",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtbm04SFZrbVdtVlc5VDJDV09GandHSTNUNlFJVVJXRG9PaFIzaTlLSDdpYTJOTHFwSnFjeVlDb2hiS2RXT3F5ZUZuTFZqUW9LSF9kQzdrTHRwVnZPalBPTWYzNjRraGFGSzZtWHNDMA?oc=5",
-   "src": "오토레이싱",
-   "date": "2026-12-10"
-  },
-  {
-   "ko": "레드불 F1, 최종전 역전승으로 마지막 8경기서 5승",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pOUkxdm1HX0h0ejNHQ0pXaGxoVGswb1ZfMU1KbkxKb0hvX3J1cVZNb3ZhUlJpZk9RakxxSDB5Q1RTalhSdXR4VnNObm5xdEZIVWFReXQ0YnRSZE0tQUZtblY3MnliVTBtbjQ2cE9ZWQ?oc=5",
-   "src": "오토레이싱",
-   "date": "2026-12-10"
-  },
-  {
-   "ko": "맥라렌 F1, 원스톱으로 우승 도전했지만 챔피언십 3위 상실",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CcEVVc1pwX2JpamJoaWpCdElYcEtNakQ1Z3NYTWFjdGU0enpSdXBzZjA3Nk9kaUd1Q1dTNGhvN3dfa3ZieXhKYUJyNU1nVUIteko5Q29faVFkUUpjblVoSlJ4QTlyYmJkdkVJejBzQQ?oc=5",
    "src": "오토레이싱",
    "date": "2026-12-10"
   }
