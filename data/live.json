@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 10:47 KST",
+ "updated": "2026-12-17 18:54 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5246,6 +5246,12 @@
  },
  "news": [
   {
+   "en": "Haas recruit Kokoro Sato for 2027 F1 ACADEMY season",
+   "url": "https://www.formula1.com/en/latest/article/haas-recruit-kokoro-sato-for-2027-f1-academy-season.1g8zOf17gIuZDCIOOGp8ZB",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
    "en": "Ferrari reveal launch date and name of 2027 challenger",
    "url": "https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk",
    "src": "Formula1.com",
@@ -5294,54 +5300,60 @@
    "date": ""
   },
   {
-   "en": "Leclerc pays tribute to Vasseur following resignation",
-   "url": "https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "A letter from Formula 1 President & CEO Stefano Domenicali",
-   "url": "https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K",
-   "src": "Formula1.com",
-   "date": ""
-  },
-  {
-   "en": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
-   "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "en": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
-   "date": "2026-12-16"
+   "date": "2026-12-17"
   },
   {
-   "en": "Ferrari reveals name and launch date for 2027 F1 car",
-   "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "en": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
-   "date": "2026-12-16"
+   "date": "2026-12-17"
   },
   {
-   "en": "Cadillac F1 owners cleared from criminal investigation in United States",
-   "url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "en": "Autosport Top 50 of 2026: #31 Rafael Camara",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
-   "date": "2026-12-16"
+   "date": "2026-12-17"
   },
   {
-   "en": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
-   "url": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "en": "Autosport Top 50 of 2026: #29 Oscar Piastri",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
-   "date": "2026-12-16"
+   "date": "2026-12-17"
+  },
+  {
+   "en": "Autosport Top 50 of 2026: #25 Ollie Bearman",
+   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-17"
   }
  ],
  "newsKo": [
+  {
+   "ko": "[스포츠JOB아먹기 (259) 윤재수] F1 해설위원이 생각하는 한국 모터스포츠",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NS1FfUkRYUEZteW1URkU0Q0NvR0NhRzc3RHp1T0QtMVNZOWJJaTF5MzczV1VvQV9ZUlFhVlBmdkI3aV9ZMHBDYmV6b1Q5cmxyOVI5Q3dkSE5DSkVBUW9vNzlxR2hEQTZXWWc?oc=5",
+   "src": "스포츠Q",
+   "date": "2026-12-17"
+  },
+  {
+   "ko": "아우디, F1 첫해 컨스트럭터 챔피언십 8위… 2030년 우승 경쟁 목표",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LRDh2MnFUSHFpZWg3MFBEUkVEMGMwZjNFc0FERnAtQkN1cnROMktUbi05cXlscURYeVVyTUM5THdUcEJJWHFtNGRxd2lOcVp3NjZmSnRjNERpdjVa?oc=5",
+   "src": "오토뷰",
+   "date": "2026-12-17"
+  },
+  {
+   "ko": "아우디, 포뮬러 1 데뷔 시즌 성공적 마무리…2027년 도약 준비",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JRXVrYnY3S3l3bkZURlExUmVLYVR1elpNbldzbDlFbWdQOEM5aXlkWnVFTXgxOVJrMVM4Vi16VjdlS2tHdjlHTzVhY0tYRmZ0NkJBUXJRWWZYQ1haaGlOY3BNZVBsQQ?oc=5",
+   "src": "카매거진 CAR MAGAZINE",
+   "date": "2026-12-17"
+  },
   {
    "ko": "페라리, 2027 시즌 F1 레이스카 ‘SF-27’ 2월 17일 공개",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03SC01ajdNbVlWRW15LXRibTVid1FNWVhiRGVpVl8zRFdrbkFUQ3FocXRrSVlsU3hZS1o3SGR2Tjh6WFIzS2kxWEp6WWtxQ3QycUh1THZCdHhUZnVhMjhkX1ZfS1pKYzFhdm5YekJwRQ?oc=5",
    "src": "오토레이싱",
    "date": "2026-12-17"
-  },
-  {
-   "ko": "BAT, '맥라렌 F1 팝업' 글로벌 면세시장 홀렸다…DFNI 어워드 우수상",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yUU5RTC1zX3Y0VHgxTVQ0RXJma1FnVUY0dUMxbG4zbjJTXzZnanBvcWZlUkJkdV80VmZQM1RVODBzbTdNdE1NVU1ienJnYmtRcF9ZY1NXQWtkbklPT2c?oc=5",
-   "src": "더구루",
-   "date": "2026-12-16"
   },
   {
    "ko": "[2026 F1 시즌 결산③] 메르세데스 정상 탈환, 재편된 팀 경쟁 구도",
@@ -5350,8 +5362,26 @@
    "date": "2026-12-16"
   },
   {
+   "ko": "윌리엄즈 F1, 2월 8일 창단 50주년 기념 FW50 리버리 공개",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ldjVqb0MzdmszMVlHeWNhSUpOb2ZzNlBXUEkweHpLYVl5MnNLN1cyb1Q4eV95MFlHQldkOVRzdEdHMloxVi1HQTVkNEw1cUhRdmc3QW55VHBLS1dwZXFQbWNaUkYtVXJsR0JfQ3luVQ?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-16"
+  },
+  {
+   "ko": "BAT, '맥라렌 F1 팝업' 글로벌 면세시장 홀렸다…DFNI 어워드 우수상",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yUU5RTC1zX3Y0VHgxTVQ0RXJma1FnVUY0dUMxbG4zbjJTXzZnanBvcWZlUkJkdV80VmZQM1RVODBzbTdNdE1NVU1ienJnYmtRcF9ZY1NXQWtkbklPT2c?oc=5",
+   "src": "더구루",
+   "date": "2026-12-16"
+  },
+  {
    "ko": "[F1] 레드불 레이싱, 레이싱 총괄 맥컬러·베르스타펜 새 레이스 엔지니어 하트 각각 선임",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0N2tMdVIya3VlZnVnLUg1dzF0WVdjSkROR0NEbWd4Ri1XNXNUZEpYUkpEMDJZWHE5cG1TSUFCaUM3R3N5NmVleWZCX3BHQ0tyd3ozUlJud3F6ZjZfODRKalF3WnNWMkkxelVGbEF3?oc=5",
+   "src": "고카넷",
+   "date": "2026-12-16"
+  },
+  {
+   "ko": "맥라렌 F1, 람비아세 영입 확정… 2027년 7월 1일부로 수석 레이싱 책임자 맡는다",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16d0dTVHB2aHdfSHYtTG9xZG93a2l3R25LZjk2Z0VzVThQamEwZnFoMENWV3VLZHJYYVUtWGdEU2pCWVBnTVg2aW03dkttYjI5ZXZGQzNBRVUyaHh3UDNibm92aGRqSlU3a1J0dmJn?oc=5",
    "src": "고카넷",
    "date": "2026-12-16"
   },
@@ -5362,21 +5392,9 @@
    "date": "2026-12-16"
   },
   {
-   "ko": "맥라렌 F1, 람비아세 영입 확정… 2027년 7월 1일부로 수석 레이싱 책임자 맡는다",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16d0dTVHB2aHdfSHYtTG9xZG93a2l3R25LZjk2Z0VzVThQamEwZnFoMENWV3VLZHJYYVUtWGdEU2pCWVBnTVg2aW03dkttYjI5ZXZGQzNBRVUyaHh3UDNibm92aGRqSlU3a1J0dmJn?oc=5",
-   "src": "고카넷",
-   "date": "2026-12-16"
-  },
-  {
    "ko": "F1 페르스타펜, 올해 수입 959억원…5년 연속 1위",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pRkZnanc2VXdyMlJHTXFONHJ6cm5nX1RMQkpvc0FsaXoybWZIcmY2dTZUNzZjQWYtMzlpMTc5a1BBNkQxbWVCbGVwRQ?oc=5",
    "src": "Daum",
-   "date": "2026-12-15"
-  },
-  {
-   "ko": "F1 드라이버 & 팀 라인업 (2026/2027): 엔트리 번호·파워유닛·프로필 | All Football",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KcS1FenZpNWJZaV9EN2FiV2FmTEpnUFQ2al9jeTg4VFhnYXk2Tm96RTduOXlWUjNMY2VqM3JVN0dYYUN3dTRIdi0wdjZUUQ?oc=5",
-   "src": "懂球帝",
    "date": "2026-12-15"
   },
   {
@@ -5384,24 +5402,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OTXJaemcta1E0WU4xRVZ3OWRlNkNZb1hsa0t3b0VBbG5MZ2JrSVVOYkdOUkpoTmFvdGFIbVJYY1lRakVyQ3FDdTM1eGhyNTJvRE1ZZlh3TGUxWU1kWVVYQnUyRnRfdFBlUEhOMk5QZw?oc=5",
    "src": "오토레이싱",
    "date": "2026-12-15"
-  },
-  {
-   "ko": "F1 페라리 바세르 감독 전격 사임…비냐 CEO 임시 지휘",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nUUhYRUpuOGY4Ym1uQ3NpX0dIcDdkSHp1dXFZYUw5Rjl4SFhueUVGV3FYc1g2RS1UQms3SXBBSmt3cHlWRTB4cVZHNFI5Sjd6U2FmWQ?oc=5",
-   "src": "이투데이",
-   "date": "2026-12-15"
-  },
-  {
-   "ko": "[2026 F1 시즌 결산①] 새 기술 규정이 바꾼 경쟁 질서",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wRUQybElTcENSV3lSYVNmZ3dBWnE0bldXZDltQUhrbnVwa3RYdXhjMlo2dFVzakZQbkgyQzVQZDFNT21hblVoMVBxVUxMQUF1MWZTOVFxdEF6VWhuaHFmMEVQRDJWZDIzS3J2QzZZRQ?oc=5",
-   "src": "오토레이싱",
-   "date": "2026-12-14"
-  },
-  {
-   "ko": "페라리 F1 팀 대표 프레드 바세르 사임… 베네데토 비냐 CEO가 임시 대행",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWVMRzFTaVI0SWlxd2M5MGNfblJCNnp0aXh1WGw3dkYtZ1p5TUxlbkNuZGxDVDdwdHhOV0ZyTlBFb1piS3RhLWJmaTRqMy1CSkJlUkltY0twNjBjZk5KS3AtaDV6R3l4MExndk5FZ1k0TDU3d21wZHJfUElSeWRzWDNFYmNtNTFFMjRSeVBYalAwY0xYNkNTM2lYbkZnbmtqQi1mbVh6N3ZiYS1qR0p6LWp4WjNDSVo4dGI2RQ?oc=5",
-   "src": "Hypebeast.KR",
-   "date": "2026-12-14"
   }
  ]
 }
