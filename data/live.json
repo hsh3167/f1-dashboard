@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 02:55 KST",
+ "updated": "2026-12-18 14:26 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5300,6 +5300,12 @@
    "date": ""
   },
   {
+   "en": "Ex-F1 driver Jack Doohan secures factory Toyota drive in Super GT",
+   "url": "https://www.motorsport.com/supergt/news/ex-f1-driver-jack-doohan-secures-factory-toyota-drive-in-super-gt/10883582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "src": "Motorsport",
+   "date": "2026-12-18"
+  },
+  {
    "en": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
    "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
@@ -5322,15 +5328,21 @@
    "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
    "date": "2026-12-17"
-  },
-  {
-   "en": "Autosport Top 50 of 2026: #29 Oscar Piastri",
-   "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "src": "Autosport",
-   "date": "2026-12-17"
   }
  ],
  "newsKo": [
+  {
+   "ko": "아우디, F1 첫 시즌 8위·2030년 타이틀 경쟁 목표",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PU2IyZjltZE13MlhpUEVMU3FiVlBuTG81a2pHUUwtR0RZODA4em5WRkFLaG1XZk00WlY3N0lkOEV1cFdGTk0tU21rOUtvX0RtTEJwdHl1NXBSTWlhUXJmNnk0cHRzcG40b0dqSlI5MA?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-18"
+  },
+  {
+   "ko": "사토 코코로, 일본인 최초 F1 아카데미 진출",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YRlJNenlRdmNYTGxTTkxZMEwybTlaWlZXbWdOVUxzNVIxZUdGWGphN2dtUGJLMjJXRmJZbVlFYWt1RUFMQ3lfR0hpdWJ5eTM0SXU3OVNsalJTQlEyQm1RaUpUMllEcVBGWFh1RHF6Yw?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-18"
+  },
   {
    "ko": "[스포츠JOB아먹기 (259) 윤재수] F1 해설위원이 생각하는 한국 모터스포츠",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NS1FfUkRYUEZteW1URkU0Q0NvR0NhRzc3RHp1T0QtMVNZOWJJaTF5MzczV1VvQV9ZUlFhVlBmdkI3aV9ZMHBDYmV6b1Q5cmxyOVI5Q3dkSE5DSkVBUW9vNzlxR2hEQTZXWWc?oc=5",
@@ -5356,12 +5368,6 @@
    "date": "2026-12-17"
   },
   {
-   "ko": "도리토스 로디드, 셰프 고든 램지와 메르세데스-AMG 페트로나스 F1 드라이버 조지 러셀 주연의 역동적인 광고 공개",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQnVUUFI0b2NmMEVIaEY1bG9IOVhxN2F0Rm9Eckd2Nks3SkpvUGN5RHQ3WnozekE0ejVtRVZkU19NWlZmd1puMzZnbXJ4MU9XMi03UVJpN05wMVByem5HT2xyLWhfdldJQzRxQw?oc=5",
-   "src": "일간제주",
-   "date": "2026-12-16"
-  },
-  {
    "ko": "[2026 F1 시즌 결산③] 메르세데스 정상 탈환, 재편된 팀 경쟁 구도",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1Q0ZXTU14OVc1QURET1IxT1NUY0xTRkluVWtkZUN6Z2FpVFpvcExUSG04dkYxVjNyX05oRVYxZHpra1JreXdpQ2dsMlBoY0dIalc2OFVTdWVQX2lrLXlNUXpqcTV1bW5jWFp4TDZhTQ?oc=5",
    "src": "오토레이싱",
@@ -5377,12 +5383,6 @@
    "ko": "맥라렌 F1, 람비아세 영입 확정… 2027년 7월 1일부로 수석 레이싱 책임자 맡는다",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16d0dTVHB2aHdfSHYtTG9xZG93a2l3R25LZjk2Z0VzVThQamEwZnFoMENWV3VLZHJYYVUtWGdEU2pCWVBnTVg2aW03dkttYjI5ZXZGQzNBRVUyaHh3UDNibm92aGRqSlU3a1J0dmJn?oc=5",
    "src": "고카넷",
-   "date": "2026-12-16"
-  },
-  {
-   "ko": "'18년 우승 갈증' 페라리 F1, 바수르 대표 사임…새 사령탑 물색",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vZlJGUHMyYXNPTHFiVHFKOTZoTl8tRURsWW1wcnlrV1BIYlBGaXRPZi1kUXgzNlplblBjdVZ0MFl6a3pGc01lcVZRUHJFWGFveWhNaGdoazBRVFBzd3Y1VGZ4XzNCLUpKYmfSAW5BVV95cUxNWWpHSW9PcmVoVlNYb1VPY0NSc0QxTVZUdHBxdk1TNVJSZ3ByV1ExLXZDYkhMZ21WV25MSTNSb2pGODlrd3pNc0Q5VDk5WGlYTnNoekFTNHV6UVhwcThVcUVIeWM0SVJXbWNMX0RxUQ?oc=5",
-   "src": "지피코리아",
    "date": "2026-12-16"
   },
   {
