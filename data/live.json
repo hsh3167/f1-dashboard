@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 09:32 KST",
+ "updated": "2026-12-19 18:15 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5300,6 +5300,18 @@
    "date": ""
   },
   {
+   "en": "Cadillac opens factory for F1 2030 V8 engines",
+   "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-19"
+  },
+  {
+   "en": "Ferrari unhappy with fading finish to F1 2026 as CEO calls for harmony to be restored",
+   "url": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "src": "Motorsport",
+   "date": "2026-12-19"
+  },
+  {
    "en": "Key Ferrari F1 engineer Togninalli departs Maranello",
    "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
@@ -5316,30 +5328,30 @@
    "url": "https://www.motorsport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "src": "Motorsport",
    "date": "2026-12-18"
-  },
-  {
-   "en": "Max Verstappen: \"Only one thing counts\" after 2026 F1 title defeat",
-   "url": "https://www.motorsport.com/f1/news/max-verstappen-insists-only-one-thing-counts-after-skipping-2026-fia-awards-in-shanghai/10882783/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-18"
-  },
-  {
-   "en": "Red Bull adds another Dutch talent to its F1 junior programme",
-   "url": "https://www.motorsport.com/f1/news/red-bull-adds-another-dutch-talent-to-its-f1-junior-programme/10883797/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-18"
   }
  ],
  "newsKo": [
   {
-   "ko": "아우디, F1 첫 시즌 8위·2030년 타이틀 경쟁 목표",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PU2IyZjltZE13MlhpUEVMU3FiVlBuTG81a2pHUUwtR0RZODA4em5WRkFLaG1XZk00WlY3N0lkOEV1cFdGTk0tU21rOUtvX0RtTEJwdHl1NXBSTWlhUXJmNnk0cHRzcG40b0dqSlI5MA?oc=5",
+   "ko": "[2026 F1 시즌 결산④] F1 기술 혁명은 무엇을 바꿨나",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lUDFJNGtHTWF2Zk1UMTlyVTE5dV9YeW1EMHZNaWVHZEtHZFJuT2RveTgwbWJ6SVF5YlRheC1mVEdCMHhlek43b3M3a1BMa2h6c3ozdkVFT2JiM1lPeWtEY25lSnJnbmJ5dGZnZFFZYw?oc=5",
    "src": "오토레이싱",
+   "date": "2026-12-19"
+  },
+  {
+   "ko": "[F1 분석] ‘20세 신인' 안토넬리가 최연소 챔피언이 된 이유",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4eTAySDctUjJYWkFMQ1JNSGpCdFUyQ0pUXzZHVHpLSkJTZlpIR1g2eHAzQ1U3WWJQcmNVamVRUG5jaWJJUEFMRmVJSHVQVmlsc3B3ejB1UnY1TzhnLXdFaDJ5VjNkN1NxbUc0?oc=5",
+   "src": "https://www.standingout.kr/",
    "date": "2026-12-18"
   },
   {
    "ko": "사토 코코로, 일본인 최초 F1 아카데미 진출",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YRlJNenlRdmNYTGxTTkxZMEwybTlaWlZXbWdOVUxzNVIxZUdGWGphN2dtUGJLMjJXRmJZbVlFYWt1RUFMQ3lfR0hpdWJ5eTM0SXU3OVNsalJTQlEyQm1RaUpUMllEcVBGWFh1RHF6Yw?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-18"
+  },
+  {
+   "ko": "아우디, F1 첫 시즌 8위·2030년 타이틀 경쟁 목표",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PU2IyZjltZE13MlhpUEVMU3FiVlBuTG81a2pHUUwtR0RZODA4em5WRkFLaG1XZk00WlY3N0lkOEV1cFdGTk0tU21rOUtvX0RtTEJwdHl1NXBSTWlhUXJmNnk0cHRzcG40b0dqSlI5MA?oc=5",
    "src": "오토레이싱",
    "date": "2026-12-18"
   },
@@ -5390,18 +5402,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yUU5RTC1zX3Y0VHgxTVQ0RXJma1FnVUY0dUMxbG4zbjJTXzZnanBvcWZlUkJkdV80VmZQM1RVODBzbTdNdE1NVU1ienJnYmtRcF9ZY1NXQWtkbklPT2c?oc=5",
    "src": "더구루",
    "date": "2026-12-16"
-  },
-  {
-   "ko": "맥라렌 F1, 람비아세 영입 확정… 2027년 7월 1일부로 수석 레이싱 책임자 맡는다",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16d0dTVHB2aHdfSHYtTG9xZG93a2l3R25LZjk2Z0VzVThQamEwZnFoMENWV3VLZHJYYVUtWGdEU2pCWVBnTVg2aW03dkttYjI5ZXZGQzNBRVUyaHh3UDNibm92aGRqSlU3a1J0dmJn?oc=5",
-   "src": "고카넷",
-   "date": "2026-12-16"
-  },
-  {
-   "ko": "F1 페르스타펜, 올해 수입 959억원…5년 연속 1위",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pRkZnanc2VXdyMlJHTXFONHJ6cm5nX1RMQkpvc0FsaXoybWZIcmY2dTZUNzZjQWYtMzlpMTc5a1BBNkQxbWVCbGVwRQ?oc=5",
-   "src": "Daum",
-   "date": "2026-12-15"
   }
  ]
 }
