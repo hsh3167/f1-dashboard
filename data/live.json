@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 06:04 KST",
+ "updated": "2026-12-22 11:41 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5332,6 +5332,18 @@
  ],
  "newsKo": [
   {
+   "ko": "F1, 올해 누적 관중 720만 명⋯역대 최다 기록",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16T2RTdnJTN0hkei1fVUljSnpVc2I5MFpyaVBXYXNYY0wtRmNsX1BNdHRQeFJlNFRnMmJUdVNwMnEzOFlzUWpCQ0xrcXRyOGJWako2OQ?oc=5",
+   "src": "이투데이",
+   "date": "2026-12-22"
+  },
+  {
+   "ko": "F1 애스턴마틴, 앤디 코웰과 결별⋯데이비드 조지 기술이사 선임",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJYjFTM3NYcXNfaFpWdEM4a2o3OUxkdzkxektqNFVBSnBmdm44RXlNWkhiZnVna3ZfY1NYa25zcmhZOERsRHhOLVNpRTUtT25tWmEyMQ?oc=5",
+   "src": "이투데이",
+   "date": "2026-12-22"
+  },
+  {
    "ko": "[FOCUS] F1 드라이버 22명은 왜 그 번호를 선택했을까?",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHcDBOZ2NCN2wtNE9aVFRZNm4yeVFxS2wyazkzNUREa3BqQjFJNFhHd0JRaGxNNEhlNE1WV3Rfd0xXeFJvNFV2NTNBT1VQRnFVOVN5M3RfTG9ELUM4UEhVQ2xLM0xWXzQ2VDZyTW5oTQ?oc=5",
    "src": "오토레이싱",
@@ -5386,22 +5398,10 @@
    "date": "2026-12-19"
   },
   {
-   "ko": "아우디 드라이버 개발 프로그램, 2026 시즌 F1 아카데미 3위·F3 준우승 성과 거둬",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nTWNSRllQMUswNlN5aUJfSHJsYS03VmJ5a1BtZnJpa1dTcENUMDgwdXJIWThVNVpiOERTZWpUUWFiLWNVZmNWenRwbXozQUNGUVZMY3k2UnVlUDI5YVVNUjZZbTR0bUlxQTVWMDlB?oc=5",
-   "src": "고카넷",
-   "date": "2026-12-18"
-  },
-  {
-   "ko": "[F1 분석] ‘20세 신인' 안토넬리가 최연소 챔피언이 된 이유",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4eTAySDctUjJYWkFMQ1JNSGpCdFUyQ0pUXzZHVHpLSkJTZlpIR1g2eHAzQ1U3WWJQcmNVamVRUG5jaWJJUEFMRmVJSHVQVmlsc3B3ejB1UnY1TzhnLXdFaDJ5VjNkN1NxbUc0?oc=5",
-   "src": "https://www.standingout.kr/",
-   "date": "2026-12-18"
-  },
-  {
-   "ko": "사토 코코로, 일본인 최초 F1 아카데미 진출",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YRlJNenlRdmNYTGxTTkxZMEwybTlaWlZXbWdOVUxzNVIxZUdGWGphN2dtUGJLMjJXRmJZbVlFYWt1RUFMQ3lfR0hpdWJ5eTM0SXU3OVNsalJTQlEyQm1RaUpUMllEcVBGWFh1RHF6Yw?oc=5",
-   "src": "오토레이싱",
-   "date": "2026-12-18"
+   "ko": "도리토스 로디드, 셰프 고든 램지와 메르세데스-AMG 페트로나스 F1 드라이버 조지 러셀 주연의 역동적인 광고 공개",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBCQnVUUFI0b2NmMEVIaEY1bG9IOVhxN2F0Rm9Eckd2Nks3SkpvUGN5RHQ3WnozekE0ejVtRVZkU19NWlZmd1puMzZnbXJ4MU9XMi03UVJpN05wMVByem5HT2xyLWhfdldJQzRxQw?oc=5",
+   "src": "일간제주",
+   "date": "2026-12-19"
   }
  ]
 }
