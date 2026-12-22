@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 11:41 KST",
+ "updated": "2026-12-22 19:17 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5246,6 +5246,12 @@
  },
  "news": [
   {
+   "en": "How the pecking order changed throughout 2026",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
    "en": "Cadillac’s best and worst moments from 2026",
    "url": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
    "src": "Formula1.com",
@@ -5300,10 +5306,16 @@
    "date": ""
   },
   {
-   "en": "Eddie Irvine on Ferrari, Leclerc vs Hamilton and Antonelli",
-   "url": "https://www.formula1.com/en/latest/article/exclusive-eddie-irvine-on-ferrari-leclerc-vs-hamilton-and-antonellis-insane-talent.3xczFJq3qIhQRBDLnohlAl",
-   "src": "Formula1.com",
-   "date": ""
+   "en": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+   "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-22"
+  },
+  {
+   "en": "Why Miami was the first sign Piastri needed driving style change",
+   "url": "https://www.motorsport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-driving-style-change-/10884346/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "src": "Motorsport",
+   "date": "2026-12-22"
   },
   {
    "en": "Cowell leaves Aston Martin as former Honda engineer joins",
@@ -5315,18 +5327,6 @@
    "en": "Red Bull explains the key factors to its 2026 F1 turnaround",
    "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
-   "date": "2026-12-21"
-  },
-  {
-   "en": "McLaren “can’t just put all of their complaints on the engine”, says Bernie Collins",
-   "url": "https://www.motorsport.com/f1/news/mclaren-cant-just-put-all-of-their-complaints-on-the-engine-says-bernie-collins/10884291/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-21"
-  },
-  {
-   "en": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
-   "url": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
    "date": "2026-12-21"
   }
  ],
