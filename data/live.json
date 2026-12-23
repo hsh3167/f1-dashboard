@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 04:21 KST",
+ "updated": "2026-12-23 10:25 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -1408,7 +1408,7 @@
    {
     "p": 11,
     "d": "bortoleto",
-    "g": 16,
+    "g": 23,
     "pts": 0,
     "t": "+42.748"
    },
@@ -1925,7 +1925,7 @@
    {
     "p": 18,
     "d": "alonso",
-    "g": 21,
+    "g": 23,
     "pts": 0,
     "t": "+4.980"
    },
@@ -3769,7 +3769,7 @@
    {
     "p": 14,
     "d": "lawson",
-    "g": 7,
+    "g": 23,
     "pts": 0,
     "t": "+36.588"
    },
@@ -5324,8 +5324,8 @@
    "date": "2026-12-22"
   },
   {
-   "en": "Max Verstappen recalls the day Gianpiero Lambiase walked off the pitwall at Imola",
-   "url": "https://www.motorsport.com/f1/news/verstappen-reveals-the-day-lambiase-unplugged-and-walked-off-the-pit-wall-at-imola/10883599/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "en": "Guenther Steiner warns Christian Horner and Ferrari could clash",
+   "url": "https://www.motorsport.com/f1/news/guenther-steiner-explains-why-christian-horner-and-ferrari-could-clash-you-dont-get-it-at-your-terms/10883821/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "src": "Motorsport",
    "date": "2026-12-22"
   }
@@ -5344,12 +5344,6 @@
    "date": "2026-12-22"
   },
   {
-   "ko": "F1 애스턴마틴, 앤디 코웰과 결별⋯데이비드 조지 기술이사 선임",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJYjFTM3NYcXNfaFpWdEM4a2o3OUxkdzkxektqNFVBSnBmdm44RXlNWkhiZnVna3ZfY1NYa25zcmhZOERsRHhOLVNpRTUtT25tWmEyMQ?oc=5",
-   "src": "이투데이",
-   "date": "2026-12-22"
-  },
-  {
    "ko": "F1, 올 시즌 관중 720만명 '역대 최다'…전년 대비 6% 증가",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52RVIwTG1GRGl5c1ZTbm9QYWZfaXAwcXc2LXV0RTlHQy1HNzI0RnB3bUpZakE3c0p4YmxtRzlrUDBYZ1poVkdFWGZ4Z3VHVXh1eFgycTBPSkoyYkYtZi00SENmZXNTX09qaGfSAW5BVV95cUxQYmlydmJWTGhoUHVFNTNiSjJKZTgycjFXX3F3MEtNWW9tcFhpbzR6RzB2c2FrMXhiUVZNQnRHdzFna0dVYzhaWkJFZHNfazgtVGVjdzBOZjF6cjJQY1hPMW1TX0ttbGx6NkFNWmNjZw?oc=5",
    "src": "지피코리아",
@@ -5362,6 +5356,12 @@
    "date": "2026-12-21"
   },
   {
+   "ko": "정해인·세븐틴도 빠졌다…F1 애호가를 위한 여행지 아부다비",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12dlFwamY4OXk3cTRvRUZHQmdrcjZ3Y3RFT0NEZkJGUnA3WUVfX2ljV3VzMkNNZHpQdGR1akV2M0I2MW5lS1hfZWFNOWIzNzFMMmRBNw?oc=5",
+   "src": "매일경제",
+   "date": "2026-12-20"
+  },
+  {
    "ko": "고작 16살인데 전격 은퇴 선언!…'50년 만의 女 F1 드라이버' 기대 모았던 천재 소녀의 놀라운 선택→\"은하를 연구하고 직접 탐험하고 싶어\"",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xZjhXM2hEbG1BQXFqdnBnS3hMRkZlQXVTWFBoTXlkWC1UYnJ2SC0zZ3hEZm5HVzBGVjY3OVllY3JfWjN4TDdrYm9uRVE2Rk5VaVZKNXluNDRoZUI4RFF1M2I0M3o2RDNoQnBzWTExek0?oc=5",
    "src": "SPOTV NEWS",
@@ -5370,18 +5370,6 @@
   {
    "ko": "[FOCUS] 시즌을 마친 F1 머신은 어디로 갈까?",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GS0FnMElWalVrMW9rVHAyZkhrWEZKM0JJd0MwRmkzWXo5aF9SbVJvd2FROGlTb3lKSWlra1FMeUFwOGxMb1hTb24yM0Y2MmhCZFpKZVdNMXc3cFIwY3RMSks5S0Z2V1U1d3BnbzBrMA?oc=5",
-   "src": "오토레이싱",
-   "date": "2026-12-20"
-  },
-  {
-   "ko": "정해인·세븐틴도 빠졌다…F1 애호가를 위한 여행지 아부다비",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12dlFwamY4OXk3cTRvRUZHQmdrcjZ3Y3RFT0NEZkJGUnA3WUVfX2ljV3VzMkNNZHpQdGR1akV2M0I2MW5lS1hfZWFNOWIzNzFMMmRBNw?oc=5",
-   "src": "매일경제",
-   "date": "2026-12-20"
-  },
-  {
-   "ko": "아우디 F1, 유럽 포뮬러 리저널 챔피언 올리비에리 육성 프로그램에 발탁",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wb1dSYk1HbWhndUE2ODNzc2FCSVNNOEdxV1ctMkFLY0I0dnF3ME8zTkhQaXJuakotc0Nma3Q5YThMWHc1WXhNdUNfZW1mNUpaM0FiNVFFTHc2R0hhTGxlTDJFeUtiQ24zYURNSTdlRQ?oc=5",
    "src": "오토레이싱",
    "date": "2026-12-20"
   },
@@ -5398,9 +5386,21 @@
    "date": "2026-12-20"
   },
   {
+   "ko": "아우디 F1, 유럽 포뮬러 리저널 챔피언 올리비에리 육성 프로그램에 발탁",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wb1dSYk1HbWhndUE2ODNzc2FCSVNNOEdxV1ctMkFLY0I0dnF3ME8zTkhQaXJuakotc0Nma3Q5YThMWHc1WXhNdUNfZW1mNUpaM0FiNVFFTHc2R0hhTGxlTDJFeUtiQ24zYURNSTdlRQ?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-20"
+  },
+  {
    "ko": "[2026 F1 시즌 결산④] F1 기술 혁명은 무엇을 바꿨나",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lUDFJNGtHTWF2Zk1UMTlyVTE5dV9YeW1EMHZNaWVHZEtHZFJuT2RveTgwbWJ6SVF5YlRheC1mVEdCMHhlek43b3M3a1BMa2h6c3ozdkVFT2JiM1lPeWtEY25lSnJnbmJ5dGZnZFFZYw?oc=5",
    "src": "오토레이싱",
+   "date": "2026-12-19"
+  },
+  {
+   "ko": "페라리 F1 새 사령탑 누가 맡나…호너·리볼라 물망",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VSUQ5YWxKN0pzaVdKaXRVLWpVTERGUUs3VHdtU3dBWW95SnZzSkZFNDMtMHllMjRKNExTVGtaLUNldEJvYUJKRXJuaw?oc=5",
+   "src": "Daum",
    "date": "2026-12-19"
   }
  ]
