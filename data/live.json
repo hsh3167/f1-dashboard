@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 03:45 KST",
+ "updated": "2026-12-25 10:21 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5338,9 +5338,21 @@
    "date": "2026-12-24"
   },
   {
-   "ko": "BMW, F1 복귀하지 않을 것...양산차에 쓰지도 못할 기술 선 긋기",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FTEVGRnF6X210eURVR19LeVpZNGdwQUdBZ0R4N3JKckRoNDEyZUphd3NZSVA3TVk1NHd4Wlp4VHlGdWVFQUFBdGEtbE4?oc=5",
+   "ko": "메르세데스-AMG F1, 2026 F1 13라운드 이탈리아 GP 원투 피니시… 키미 안토넬리 우승",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEEzMzJESERNSzFHQzg2cWcwOTdhUWw3V0hGVmVFR2ZLRTFIRVN1ck5VWi15WTBHN0VWUkQ1bHdyaXViY1VlSGNMRUN0QVVhYzQxVkVvX0JqWU1ZeUZyVC1LRHdaN1MzSDM1dEpfMFBUMllIemZMb0VIS1U1R1RvTUJRMFlUWTRuS2lnX0hDNWs0ZmNTU01HTjNCTnZDbGpFdWY0R01YSjFURzlHTHZyTjZWeWpfekUtTHc2UVNVY01rMmhqSThydFFDSUUwaUF6UDZsSFBmdGw3VDlmMlVjS2RkUmM3dUhkak1HaEw5QlE3dHRRTHc?oc=5",
    "src": "다나와 자동차",
+   "date": "2026-12-24"
+  },
+  {
+   "ko": "BYD에 이어 지리차까지…中 첫 F1팀 누가 만들까",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0RjBRNnhKQUJBZGw0dGtjQm1HUXJpZ0hfZ2RMTnNwRnZCT2hUZEpXVlNEclU4V19LSmlNbm1IblRGdUd0YUE?oc=5",
+   "src": "Daum",
+   "date": "2026-12-24"
+  },
+  {
+   "ko": "우승했더니 참가비만 96억원…F1 메르세데스, 캐딜락의 10배",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50eHlRalc0SzFBT2FHTWVTQnVURjFYZ1Y1bUhTc3RfYTNOcXl5LVVUTFpvQ2RjYlBoUFRHaHQ2S0U0ZDdheHBodmtPbUljbUhPRlllVDRkX0E0VGNMbWhuNlI3QUw5Z05aR3fSAW5BVV95cUxNcWVJbWQ3UTBTWUJtRXJtR05pSmR5ZFhXOU1mSlBOYnFQSkpoSFhqWGNzYThtSFprcUI2WF9OampKSmV0c3ZHdDRiOV91N2t3d2ZlVzFaTWZXRkxHVHJRVlAyanRVcXBuajd1MDNZZw?oc=5",
+   "src": "지피코리아",
    "date": "2026-12-24"
   },
   {
@@ -5374,6 +5386,12 @@
    "date": "2026-12-23"
   },
   {
+   "ko": "73년 만에 탄생한 이탈리아 F1 챔피언…축하 대신 쏟아진 비난, 왜?",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12WklvdDBMNWRNSXhqUmdkRmFmZ1FraDdJWmgyNHhFTmJyWnNySUpza3RlSXhiT3JmTDczeEtNRE9rUmJib3RxWVhLN3MtbmtQRTd6eF9TZUtzV3B4QmtraEgyNA?oc=5",
+   "src": "MHN스포츠",
+   "date": "2026-12-23"
+  },
+  {
    "ko": "F1 드라이버는 서킷 밖에서 어떤 차를 탈까? 부가티 베이론",
    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPcUxUSlhfOC1DNGgtMjBzR0FzYmF5c2VlTzl0QzdiQ2R6OTJtWG5NVWVsMHBpeDYtRmxVdGYzSFI3cjlVT3RwNXBoM2o0cUM1NjV6M1UzN3dXZkdTVV9KVTJTeHFUZk16OTFJdW1jZEFxNVM4QUFJZTNQeXoyQ1lsQ21YbEh1cS1sdHI1OVVtNmJlWUhUWGVBV2RuUDA2M2h3X2xpaUozZVBTU0FiRzFxZzVFbzUwZVgwM1gzZWFqZlozUmtOLXdVR2UzYktqbkJHZHNWSWFHcGNzbm1xTGo2ZEFXdnM3SlF0Q1l2LTJsaEJVMlBQcHU0YTVtUlNHX0Z3UjBjem93SjhxZkhvOHJubjRoalVCSldqcHRvR1M2SzlYVm11QnB5bEFlNmJzTTE3OTFmSTgxeEtQc1BsNU9SVVFzUExrWEY1SHNnd1dZeXNPSmRIUDRoUg?oc=5",
    "src": "지큐 코리아 (GQ Korea)",
@@ -5384,24 +5402,6 @@
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16T2RTdnJTN0hkei1fVUljSnpVc2I5MFpyaVBXYXNYY0wtRmNsX1BNdHRQeFJlNFRnMmJUdVNwMnEzOFlzUWpCQ0xrcXRyOGJWako2OQ?oc=5",
    "src": "이투데이",
    "date": "2026-12-22"
-  },
-  {
-   "ko": "F1 애스턴마틴, 앤디 코웰과 결별⋯데이비드 조지 기술이사 선임",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJYjFTM3NYcXNfaFpWdEM4a2o3OUxkdzkxektqNFVBSnBmdm44RXlNWkhiZnVna3ZfY1NYa25zcmhZOERsRHhOLVNpRTUtT25tWmEyMQ?oc=5",
-   "src": "이투데이",
-   "date": "2026-12-22"
-  },
-  {
-   "ko": "F1, 올 시즌 관중 720만명 '역대 최다'…전년 대비 6% 증가",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52RVIwTG1GRGl5c1ZTbm9QYWZfaXAwcXc2LXV0RTlHQy1HNzI0RnB3bUpZakE3c0p4YmxtRzlrUDBYZ1poVkdFWGZ4Z3VHVXh1eFgycTBPSkoyYkYtZi00SENmZXNTX09qaGfSAW5BVV95cUxQYmlydmJWTGhoUHVFNTNiSjJKZTgycjFXX3F3MEtNWW9tcFhpbzR6RzB2c2FrMXhiUVZNQnRHdzFna0dVYzhaWkJFZHNfazgtVGVjdzBOZjF6cjJQY1hPMW1TX0ttbGx6NkFNWmNjZw?oc=5",
-   "src": "지피코리아",
-   "date": "2026-12-22"
-  },
-  {
-   "ko": "[FOCUS] F1 드라이버 22명은 왜 그 번호를 선택했을까?",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHcDBOZ2NCN2wtNE9aVFRZNm4yeVFxS2wyazkzNUREa3BqQjFJNFhHd0JRaGxNNEhlNE1WV3Rfd0xXeFJvNFV2NTNBT1VQRnFVOVN5M3RfTG9ELUM4UEhVQ2xLM0xWXzQ2VDZyTW5oTQ?oc=5",
-   "src": "오토레이싱",
-   "date": "2026-12-21"
   }
  ]
 }
