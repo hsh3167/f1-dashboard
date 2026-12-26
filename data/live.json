@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 19:02 KST",
+ "updated": "2026-12-27 02:40 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5306,28 +5306,28 @@
    "date": ""
   },
   {
+   "en": "What Cadillac's ongoing brake issues says about its inferior infrastructure",
+   "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-26"
+  },
+  {
+   "en": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
+   "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-26"
+  },
+  {
    "en": "Honda details the reasons behind its struggles in F1 2026",
    "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
    "date": "2026-12-26"
   },
   {
-   "en": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
-   "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "en": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
+   "url": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "src": "Motorsport",
    "date": "2026-12-26"
-  },
-  {
-   "en": "Oscar Piastri: First time in my career I had to adapt so much",
-   "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "src": "Autosport",
-   "date": "2026-12-25"
-  },
-  {
-   "en": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
-   "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-   "src": "Autosport",
-   "date": "2026-12-25"
   }
  ],
  "newsKo": [
@@ -5341,6 +5341,18 @@
    "ko": "위스키 병에 담겨 돌아온 애스턴마틴 F1 경주차",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PSmZ6SkpTTWpyWWJTRkVRcUwwb2xvRnM2UGpuSzJCX1BRaVBNZW5MS1dKT1M1OURiWVU1ZTZ0bmxrUmZlcnhDZUoyUm81dnJDZF9PeGRlUWJjZ0djOEllRWVPRXQ0ZVVRUHpqVm1vQQ?oc=5",
    "src": "오토레이싱",
+   "date": "2026-12-26"
+  },
+  {
+   "ko": "GM, 캐딜락 브랜드로 2026년 F1 레이스 합류",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WZ0xNWEUxZ1V2bG9iYlhfS3VyUVNwWW9sS0M3VXdjRDJOc3l2WFJkUEV1cDVEdXNBbWJBM05tYjFRMlE1a19jVDdnNlhVVW91dVdEZVpxenBYUm5QNGFJaTM0c1dkY2xpdUQtM0JzSFo?oc=5",
+   "src": "다나와 자동차",
+   "date": "2026-12-26"
+  },
+  {
+   "ko": "[기술 인사이트] ‘혼다’의 F1 엔진 사용하는 ‘맥라렌’",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5UZUh5WEQ2a29MY1NRdEkwdkZTQmxTSHI0aVJ2bHBxZFRNa1dyTFpLTUpCOE9OeHRsWEU0bjNhUWpvWXp0Tm52Q3BJeGFjQ2Z5bkJWY0hPY2IxQXBlalE?oc=5",
+   "src": "다나와 자동차",
    "date": "2026-12-26"
   },
   {
@@ -5368,12 +5380,6 @@
    "date": "2026-12-24"
   },
   {
-   "ko": "메르세데스-AMG F1, 2026 F1 13라운드 이탈리아 GP 원투 피니시… 키미 안토넬리 우승",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEEzMzJESERNSzFHQzg2cWcwOTdhUWw3V0hGVmVFR2ZLRTFIRVN1ck5VWi15WTBHN0VWUkQ1bHdyaXViY1VlSGNMRUN0QVVhYzQxVkVvX0JqWU1ZeUZyVC1LRHdaN1MzSDM1dEpfMFBUMllIemZMb0VIS1U1R1RvTUJRMFlUWTRuS2lnX0hDNWs0ZmNTU01HTjNCTnZDbGpFdWY0R01YSjFURzlHTHZyTjZWeWpfekUtTHc2UVNVY01rMmhqSThydFFDSUUwaUF6UDZsSFBmdGw3VDlmMlVjS2RkUmM3dUhkak1HaEw5QlE3dHRRTHc?oc=5",
-   "src": "다나와 자동차",
-   "date": "2026-12-24"
-  },
-  {
    "ko": "BMW, F1 복귀하지 않을 것...양산차에 쓰지도 못할 기술 선 긋기",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FTEVGRnF6X210eURVR19LeVpZNGdwQUdBZ0R4N3JKckRoNDEyZUphd3NZSVA3TVk1NHd4Wlp4VHlGdWVFQUFBdGEtbE4?oc=5",
    "src": "다나와 자동차",
@@ -5386,22 +5392,16 @@
    "date": "2026-12-24"
   },
   {
+   "ko": "메르세데스-AMG F1, 2026 F1 13라운드 이탈리아 GP 원투 피니시… 키미 안토넬리 우승",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaEEzMzJESERNSzFHQzg2cWcwOTdhUWw3V0hGVmVFR2ZLRTFIRVN1ck5VWi15WTBHN0VWUkQ1bHdyaXViY1VlSGNMRUN0QVVhYzQxVkVvX0JqWU1ZeUZyVC1LRHdaN1MzSDM1dEpfMFBUMllIemZMb0VIS1U1R1RvTUJRMFlUWTRuS2lnX0hDNWs0ZmNTU01HTjNCTnZDbGpFdWY0R01YSjFURzlHTHZyTjZWeWpfekUtTHc2UVNVY01rMmhqSThydFFDSUUwaUF6UDZsSFBmdGw3VDlmMlVjS2RkUmM3dUhkak1HaEw5QlE3dHRRTHc?oc=5",
+   "src": "다나와 자동차",
+   "date": "2026-12-24"
+  },
+  {
    "ko": "알론소는 다카르, 페르스타펜은 데이토나…F1 챔피언들의 새해 도전",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xVGRCcnQwc3NISFhuZHVtMDNsb19jYzJXcl9jWk1xUk1rcDY1YWFiTjNrNzk4SUdoUDV6cUE4OGIzYlZBcm9OaHB0UlhoTGxIaHdOWHI1djN6MG53UHQ3R2ZiYzZRNzAyd2fSAW5BVV95cUxNMmpYQjZiUVZYQXBKM1lISmJVczB3YkdhSFhzaEdiVjRiYXFycC1CTEk3bk13TmVEQXF2WkRhd1g0alQ0cl9DS0k2NkJWTGxqZTRkLXlBSDhqOEwwYzdhSS1FMFdNN0gzdXl1ekdsZw?oc=5",
    "src": "지피코리아",
    "date": "2026-12-24"
-  },
-  {
-   "ko": "주인은 한때 맥라렌 F1 슈퍼카를 사기 위해 집 전체를 팔았습니다. 정말 독특한 자동차 애호가 이야기입니다.",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ2U3RDlPWUhteHN4eXFxakN2Sk9SNkpvTVhqY0FrVlMydHlTeEFqeVZKYXEzVHFJXzRZT2NBaE5wXy13Vkt6b1pfaDNPRTB3V0VGOTZmandKQ0Rlc01aSjdYaHN2RmRpV2tZRTFhQkgxNXo5dE9YaFZqWmVuSjZmZ2xQOUQ1dlBURVdlN1BCZWxGbXlOcWRSNnBJcVZpZFAwa1FNZ2dMUHBpMnFSUFN5MnRhdlNmNFk?oc=5",
-   "src": "Vietnam.vn",
-   "date": "2026-12-24"
-  },
-  {
-   "ko": "FIA, 2027년 F1 공식 엔트리 발표…11개 팀·22명 등록",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ha1lnS3RBTElWUmFKbmpvRlpzYWlDM19OTnEwUmxHZVRmal9RSlVLVEdIN3FxLWFkckI4RjhQdThQVUdraVQ5eEZMVQ?oc=5",
-   "src": "Daum",
-   "date": "2026-12-23"
   }
  ]
 }
