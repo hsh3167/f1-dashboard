@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 10:12 KST",
+ "updated": "2026-12-26 19:02 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5246,6 +5246,18 @@
  },
  "news": [
   {
+   "en": "Alpine’s best and worst moments from 2026",
+   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-alpines-best-and-worst-moments-from-2026-and-driver-head-to-heads.n2aoMfyFPeWg06ydYlIlf",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
+   "en": "The incredible stats behind the 2026 F1 season",
+   "url": "https://www.formula1.com/en/latest/article/in-numbers-the-incredible-statistics-behind-the-2026-f1-season.U4I9VvGOuxwQ07N7Ml1Rr",
+   "src": "Formula1.com",
+   "date": ""
+  },
+  {
    "en": "Haas’ best and worst moments from 2026",
    "url": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
    "src": "Formula1.com",
@@ -5294,16 +5306,16 @@
    "date": ""
   },
   {
-   "en": "Our writers on the best drivers and stories from 2026",
-   "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
-   "src": "Formula1.com",
-   "date": ""
+   "en": "Honda details the reasons behind its struggles in F1 2026",
+   "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+   "src": "Autosport",
+   "date": "2026-12-26"
   },
   {
-   "en": "Aston Martin’s best and worst moments from 2026",
-   "url": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
-   "src": "Formula1.com",
-   "date": ""
+   "en": "Honda reveals why its \"unique technology\" no longer worked under F1's new rules",
+   "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "src": "Motorsport",
+   "date": "2026-12-26"
   },
   {
    "en": "Oscar Piastri: First time in my career I had to adapt so much",
@@ -5316,21 +5328,27 @@
    "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
    "src": "Autosport",
    "date": "2026-12-25"
-  },
-  {
-   "en": "Martin Brundle: Lewis Hamilton has been “a one-man show in Team Lewis” at Ferrari",
-   "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-25"
-  },
-  {
-   "en": "Oscar Piastri: First time in my career I had to adapt so much",
-   "url": "https://www.motorsport.com/f1/news/piastri-first-time-in-my-career-i-had-to-adapt-so-much-jbl-fc-/10884888/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-25"
   }
  ],
  "newsKo": [
+  {
+   "ko": "[2026 F1 시즌 결산⑥] 기술 혁명 이후 F1은 어디로 향하는가",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmVENaNUI4MmhFLThvanBUdXZ6R19Dc3Q4Q3ZTVTlDaWtWVW1rOF95aHgwRzcxTnpINkpOSVhmZWttVm9aTEdFVTNUTzVvUmdJMHBOcGZHMkhaZ0s3R0NBRWxuODI3UzRTU244SDJraw?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-26"
+  },
+  {
+   "ko": "위스키 병에 담겨 돌아온 애스턴마틴 F1 경주차",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1PSmZ6SkpTTWpyWWJTRkVRcUwwb2xvRnM2UGpuSzJCX1BRaVBNZW5MS1dKT1M1OURiWVU1ZTZ0bmxrUmZlcnhDZUoyUm81dnJDZF9PeGRlUWJjZ0djOEllRWVPRXQ0ZVVRUHpqVm1vQQ?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-26"
+  },
+  {
+   "ko": "GM, 포드, 혼다 등 올 해부터 F1 레이싱 복귀",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxbU16aTNUNktaNGdCMjg2U0lDSmRuWDNVV2xmSHg2OFhVZVd6SGhobnFzLVlLZng3U0Qxb0xpZ0dEcjR1RDVxV1pvdkpqUURDNHp0NUM5M0N2SmVQSEdnYw?oc=5",
+   "src": "다나와 자동차",
+   "date": "2026-12-25"
+  },
   {
    "ko": "맥라렌, 2026년형 F1 머신 레이스 전 153억 원에 낙찰",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9iQW12YzFmTGNoV0hzNVBOS0ZJR2psWHJCUXRUZ2VtS3NDRnE4LVBaR29rX2dBbzdPcXZKMDMzazktOXRKQ1VSdTgxWFc?oc=5",
@@ -5383,24 +5401,6 @@
    "ko": "FIA, 2027년 F1 공식 엔트리 발표…11개 팀·22명 등록",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ha1lnS3RBTElWUmFKbmpvRlpzYWlDM19OTnEwUmxHZVRmal9RSlVLVEdIN3FxLWFkckI4RjhQdThQVUdraVQ5eEZMVQ?oc=5",
    "src": "Daum",
-   "date": "2026-12-23"
-  },
-  {
-   "ko": "명품 브랜드 '구찌'… 알핀 F1 팀 타이틀 스폰서로 2027년 데뷔",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sM2VzSmQ1RXRuTFJ0MFBfUFBIMXVLWnZBWFgtLWVVaWtjOEIzTTRjU2pXMmRCYW4tVURtS1pIMEN6MklQcWdMeHMzNFNWclVCTFpqLS1qSXJORXQ2?oc=5",
-   "src": "오토뷰",
-   "date": "2026-12-23"
-  },
-  {
-   "ko": "알핀 F1 팀, 2027 시즌 '구찌 레이싱'으로 공식 변경",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3BGOUc4bU5HY2Q5WUI5YU5CNU9vQ2pid2pmcWFJUFNsWXhXVkZuSnFLYk9oeXVNNFRKT3RvSkc0Rlg1dmoxWHlVLXhCR0dTdEhfU2YwdVZYcHQ1d3pOQkVmN2YtVldPaHlqUTJtZTI3VGczWEZLYmpQOUhGNkpmandzeEk3dFNlaGNlNVVwUQ?oc=5",
-   "src": "Hypebeast.KR",
-   "date": "2026-12-23"
-  },
-  {
-   "ko": "73년 만에 탄생한 이탈리아 F1 챔피언…축하 대신 쏟아진 비난, 왜?",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12WklvdDBMNWRNSXhqUmdkRmFmZ1FraDdJWmgyNHhFTmJyWnNySUpza3RlSXhiT3JmTDczeEtNRE9rUmJib3RxWVhLN3MtbmtQRTd6eF9TZUtzV3B4QmtraEgyNA?oc=5",
-   "src": "MHN스포츠",
    "date": "2026-12-23"
   }
  ]
