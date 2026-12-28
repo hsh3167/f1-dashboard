@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 04:49 KST",
+ "updated": "2026-12-28 10:07 KST",
  "roundsDone": 23,
  "drivers": [
   {
@@ -5312,6 +5312,12 @@
    "date": "2026-12-27"
   },
   {
+   "en": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+   "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
+   "src": "Motorsport",
+   "date": "2026-12-27"
+  },
+  {
    "en": "F1 2026 recap: Audi’s solid if unspectacular debut season",
    "url": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "src": "Motorsport",
@@ -5322,15 +5328,21 @@
    "url": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
    "src": "Motorsport",
    "date": "2026-12-27"
-  },
-  {
-   "en": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
-   "url": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www",
-   "src": "Motorsport",
-   "date": "2026-12-27"
   }
  ],
  "newsKo": [
+  {
+   "ko": "‘F1 더 무비’ 속편, 2029년 완성 전망",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16M3AzdnUxTzhmWGFFQXAzYjEwN2hVTHE5MnZibnV5TUJJNzQycFpRNU9HSnQtUEM0NkZ0WDlKb1psWF9mMl9Kb3FjbWlVVjZDRUttdmlRQXlSdWc5S1I3emxQZFp3U2ItNXRnUlFGcw?oc=5",
+   "src": "오토레이싱",
+   "date": "2026-12-28"
+  },
+  {
+   "ko": "F1 드라이버 22명이 레고가 됐다? 레고 스피드 챔피언 F1으로 보는 디깅과 스토리 콘셉트 전략",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RNEhKVkhqSFpSU0dPOTFqT2c1UXNCRWZrUDJLd2E0Z3kyWE9iRWstRFZPV3A3NjJHbk80ajZYTEJPVjNvY0ttWlYtbjZ1djBuQnNycDI4ZVFxUTdiZEpzVVM1R3Nfb29mTUN0ZmN3?oc=5",
+   "src": "오픈애즈",
+   "date": "2026-12-27"
+  },
   {
    "ko": "[비즈 트래블] F1 함성에서 미쉐린 미식까지…2027년, 다시 튀르키예로 떠날 시간",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85UnJ5VmE5WlRBdUpzSE95aG4zOTBhTFYweXNSemEwcU43ZFR3REpVZW5XWWMyNy0yMzlaQWJpVVhSVkU4Tk1nTW1ubE92dFpvRnU3M2s0eV9nSThJeHhHNGxUVDdydzg2Vlk4?oc=5",
@@ -5390,18 +5402,6 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uaGxKbEJManVELWRYX2toRmxMV1pMM25JaEtjMUFacjRWc2JqcGRqRTcwdHJsMEF2TWdsamlvWFZ1X3hGYnNta3dIdUFTS1U3R3FsNXJZTWIxVC03Z0E?oc=5",
    "src": "다나와 자동차",
    "date": "2026-12-26"
-  },
-  {
-   "ko": "F1 2026 바레인 프리시즌 테스트 1일차: 노리스 선두, 윌리엄스 최다 주행 기록",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01dmhSVkNZOExncEVfTS1IMk1oRXB5UW9rVURHelZFemc2NTdQRkswb0lBV2Y3bFhma1pwTmFYa0dyY0JaaVpJN21sbklhOGdJYU51SXV1LUM3ajg2aXdwag?oc=5",
-   "src": "다나와 자동차",
-   "date": "2026-12-26"
-  },
-  {
-   "ko": "GM, 포드, 혼다 등 올 해부터 F1 레이싱 복귀",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxbU16aTNUNktaNGdCMjg2U0lDSmRuWDNVV2xmSHg2OFhVZVd6SGhobnFzLVlLZng3U0Qxb0xpZ0dEcjR1RDVxV1pvdkpqUURDNHp0NUM5M0N2SmVQSEdnYw?oc=5",
-   "src": "다나와 자동차",
-   "date": "2026-12-25"
   }
  ]
 }
